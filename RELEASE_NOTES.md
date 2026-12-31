@@ -4,6 +4,10 @@ Die Discord-Benachrichtigungen werden aus diesen deutschen Versionshinweisen ers
 Für jede öffentliche neue Tools-Manager-Version wird ein eigener Abschnitt ergänzt.
 Englische Git-Commit-Titel werden nicht automatisch in Discord übernommen.
 
+## 1.4.1
+- **Dashboard korrigiert:** Leitstellen und Polizeischulen werden richtig benannt. Alle Gebäudetypen und acht weitere Fahrzeugtypen haben jetzt eine Bezeichnung.
+- **Weniger Berechtigungen:** Der Tools Manager darf außerhalb des Spiels nur noch die Standortdatenbank und den Fahrzeugkatalog von LSS-Manager abrufen.
+
 ## 1.4.0
 - **Neu: Leitstellenstatus** als achtes Modul im BRUHN MEDIA Appstore. Leitstellen lassen sich direkt in der Wachenliste einzeln aktivieren und deaktivieren.
 - **Sichere Bedienung:** Grüne und rote Statusbuttons zeigen den aktuellen Zustand. Beim Deaktivieren gibt es eine Sicherheitsabfrage. Nach dem Umschalten wird die Seite für eine Kontrolle neu geladen.

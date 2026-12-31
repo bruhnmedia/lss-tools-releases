@@ -4,7 +4,7 @@
 
 ## BRUHN MEDIA | Tools Manager
 
-**Aktuelle Version: 1.4.0**
+**Aktuelle Version: 1.4.1**
 
 **[Tools Manager für Tampermonkey installieren](https://raw.githubusercontent.com/bruhnmedia/lss-tools-releases/main/BRUHN_MEDIA_LSS_Tools_Manager.user.js)**
 
@@ -24,7 +24,7 @@ Sieh Dir die wichtigsten Funktionen des **BRUHN MEDIA | Tools Managers** direkt 
 | **Karten-Layouts – fünf Ansichten** | **Dashboard – Daten werden geladen** |
 | [![Karten-Layouts mit fünf auswählbaren Desktop-Ansichten](screenshots/karten-layouts.webp)](screenshots/karten-layouts.webp) | [![Dashboard beim Einlesen der Spielerdaten](screenshots/dashboard-laden.webp)](screenshots/dashboard-laden.webp) |
 
-> **Hinweis zu den Bildern:** Einige Screenshots stammen noch aus Version 1.3.1 und zeigen deshalb einen Appstore mit sieben Modulen. In der aktuellen Version **1.4.0** sind es acht.
+> **Hinweis zu den Bildern:** Einige Screenshots stammen noch aus Version 1.3.1 und zeigen deshalb einen Appstore mit sieben Modulen. In der aktuellen Version **1.4.1** sind es acht.
 
 Ein einziges Userscript mit eigenem **BRUHN MEDIA Appstore** und **acht unabhängig schaltbaren Modulen**:
 
