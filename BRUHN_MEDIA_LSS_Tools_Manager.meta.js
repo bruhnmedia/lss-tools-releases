@@ -1,8 +1,8 @@
 // ==UserScript==
 // @name         BRUHN MEDIA | LSS – Tools Manager
 // @namespace    https://github.com/bruhnmedia/lss-tools-releases
-// @version      1.4.1
-// @description  BRUHN MEDIA | Acht modulare Tools für Leitstellenspiel – jetzt mit Leitstellenstatus.
+// @version      1.5.0
+// @description  BRUHN MEDIA | Neun modulare Tools für Leitstellenspiel – jetzt mit Wachen-Check.
 // @author       BRUHN MEDIA
 // @match        https://www.leitstellenspiel.de/*
 // @match        https://leitstellenspiel.de/*

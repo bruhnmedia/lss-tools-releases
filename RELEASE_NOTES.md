@@ -2,6 +2,13 @@
 
 Für jede öffentliche neue Tools-Manager-Version wird ein eigener Abschnitt ergänzt.
 
+## 1.5.0
+- **Neu: Wachen-Check** als neuntes Modul im BRUHN MEDIA Appstore. Er zeigt, welcher Wache Fahrzeuge oder Erweiterungen fehlen und was insgesamt fehlt.
+- **Eigene Vorlagen:** Je Wachentyp eine Vorlage aus einer Musterwache übernehmen oder selbst zusammenstellen. Kleinwachen haben eigene Vorlagen.
+- **Übersichtlich:** Filter nach Leitstelle, Zustand und Name. Erweiterungen im Bau zählen nicht als fehlend, deaktivierte sind gekennzeichnet.
+- **Nur lesend:** Das Modul kauft und baut nichts. Es ist standardmäßig deaktiviert und wird im Appstore eingeschaltet.
+- **Hinweis:** Gleichwertige Fahrzeuge werden nicht verrechnet. Ein HLF 20 ersetzt in der Auswertung kein LF 20.
+
 ## 1.4.1
 - **Dashboard korrigiert:** Leitstellen und Polizeischulen werden richtig benannt. Alle Gebäudetypen und acht weitere Fahrzeugtypen haben jetzt eine Bezeichnung.
 - **Weniger Berechtigungen:** Der Tools Manager darf außerhalb des Spiels nur noch die Standortdatenbank und den Fahrzeugkatalog von LSS-Manager abrufen.
