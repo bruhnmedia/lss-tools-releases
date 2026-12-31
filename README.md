@@ -4,7 +4,7 @@
 
 ## BRUHN MEDIA | Tools Manager
 
-**Aktuelle Version: 1.6.0**
+**Aktuelle Version: 1.6.1**
 
 **[Tools Manager für Tampermonkey installieren](https://raw.githubusercontent.com/bruhnmedia/lss-tools-releases/main/BRUHN_MEDIA_LSS_Tools_Manager.user.js)**
 
@@ -14,17 +14,19 @@ Sieh Dir die wichtigsten Funktionen des **BRUHN MEDIA | Tools Managers** direkt 
 
 | BRUHN MEDIA Appstore – Module verwalten | BRUHN MEDIA-Menü – Schnellzugriff |
 |:---:|:---:|
-| [![Appstore mit sieben einzeln aktivierbaren Tools](screenshots/appstore.webp)](screenshots/appstore.webp) | [![BRUHN MEDIA-Menü mit aktivierter Verbandsfreigabe](screenshots/tools-menue.webp)](screenshots/tools-menue.webp) |
+| [![Appstore mit neun einzeln aktivierbaren Modulen](screenshots/appstore.webp)](screenshots/appstore.webp) | [![BRUHN MEDIA-Menü mit aktivierter Verbandsfreigabe](screenshots/tools-menue.webp)](screenshots/tools-menue.webp) |
+| **Wachen-Check – eigene Vorlagen** | **Leitstellenstatus – aktiv oder inaktiv** |
+| [![Wachen-Check mit Vorlage, Geltungsbereich und Musterwache](screenshots/wachen-check.webp)](screenshots/wachen-check.webp) | [![Wachenliste mit farbigen Schaltern je Leitstelle](screenshots/leitstellenstatus.webp)](screenshots/leitstellenstatus.webp) |
+| **Dashboard – Gebäude und Fahrzeuge** | **Dashboard – Fahrzeugstatus** |
+| [![Dashboard mit Gebäudetypen und Fahrzeugbestand](screenshots/dashboard.webp)](screenshots/dashboard.webp) | [![Dashboard mit Fahrzeugstatus nach Fahrzeugtyp](screenshots/dashboard-fahrzeugstatus.webp)](screenshots/dashboard-fahrzeugstatus.webp) |
+| **Verbandsverwaltung – Statistiken und Verlauf** | **Karten-Layouts – fünf Ansichten** |
+| [![Verbandsverwaltung mit Kennzahlen und Verlaufsdiagrammen](screenshots/verbandsverwaltung.webp)](screenshots/verbandsverwaltung.webp) | [![Karten-Layouts mit fünf auswählbaren Desktop-Ansichten](screenshots/karten-layouts.webp)](screenshots/karten-layouts.webp) |
+| **Kartensteuerung – Position und Zoom** | **Fuhrpark-TÜV – Ausbildungen und Personal** |
+| [![Kartensteuerung mit Einstellungen für Position und Zoom](screenshots/kartensteuerung.webp)](screenshots/kartensteuerung.webp) | [![Fuhrpark-TÜV mit Personal- und Ausbildungsübersicht](screenshots/fuhrpark-tuev.webp)](screenshots/fuhrpark-tuev.webp) |
 | **BOS Ausbauplaner – Standortübersicht** | **BOS Ausbauplaner – Standortabgleich im Detail** |
 | [![BOS Ausbauplaner mit OSM-Standorten und offenen Prüffällen](screenshots/bos-ausbauplaner-uebersicht.webp)](screenshots/bos-ausbauplaner-uebersicht.webp) | [![BOS Ausbauplaner mit abgeglichenem Feuerwehrstandort auf der Karte](screenshots/bos-ausbauplaner-detail.webp)](screenshots/bos-ausbauplaner-detail.webp) |
-| **Fuhrpark-TÜV – Ausbildungen und Personal** | **Dashboard – Gebäude und Fahrzeuge** |
-| [![Fuhrpark-TÜV mit Personal- und Ausbildungsübersicht](screenshots/fuhrpark-tuev.webp)](screenshots/fuhrpark-tuev.webp) | [![Dashboard mit Gebäudetypen und Fahrzeugbestand](screenshots/dashboard.webp)](screenshots/dashboard.webp) |
-| **Verbandsverwaltung – Statistiken und Verlauf** | **Kartensteuerung – Position und Zoom** |
-| [![Verbandsverwaltung mit Kennzahlen und Verlaufsdiagrammen](screenshots/verbandsverwaltung.webp)](screenshots/verbandsverwaltung.webp) | [![Kartensteuerung mit Einstellungen für Position und Zoom](screenshots/kartensteuerung.webp)](screenshots/kartensteuerung.webp) |
-| **Karten-Layouts – fünf Ansichten** | **Dashboard – Daten werden geladen** |
-| [![Karten-Layouts mit fünf auswählbaren Desktop-Ansichten](screenshots/karten-layouts.webp)](screenshots/karten-layouts.webp) | [![Dashboard beim Einlesen der Spielerdaten](screenshots/dashboard-laden.webp)](screenshots/dashboard-laden.webp) |
 
-> **Hinweis zu den Bildern:** Einige Screenshots stammen noch aus Version 1.3.1 und zeigen deshalb einen Appstore mit sieben Modulen. In der aktuellen Version **1.6.0** sind es neun.
+> **Hinweis zu den Bildern:** Die Aufnahmen zeigen Version 1.6.0. Nur die Bilder von BOS Ausbauplaner und Fuhrpark-TÜV stammen aus einer früheren Version.
 
 Ein einziges Userscript mit eigenem **BRUHN MEDIA Appstore** und **neun unabhängig schaltbaren Modulen**:
 

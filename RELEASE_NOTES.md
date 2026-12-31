@@ -2,6 +2,9 @@
 
 Für jede öffentliche neue Tools-Manager-Version wird ein eigener Abschnitt ergänzt.
 
+## 1.6.1
+- **Fuhrpark-TÜV korrigiert:** Fahrzeugtypen werden mit ihrem Namen angezeigt. Bisher stand beim LF 20 „Typ unbekannt“ und bei anderen Fahrzeugen nur eine Nummer. Auch die Suche findet jetzt Fahrzeuge nach Typ, zum Beispiel „RTW“.
+
 ## 1.6.0
 - **Wachen-Check – Ersatzfahrzeuge:** Du legst fest, welches Fahrzeug ein anderes ersetzen darf, zum Beispiel ein HLF 20 für ein LF 20. Jedes Fahrzeug zählt pro Wache nur einmal.
 - **Wachen-Check – mehrere Vorlagen:** Je Wachentyp sind mehrere Vorlagen möglich. Sie gelten für Wachen mit einer bestimmten Erweiterung, mit einem Text im Namen oder nach Auswahl von Hand.
