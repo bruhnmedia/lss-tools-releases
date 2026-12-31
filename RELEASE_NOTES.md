@@ -1,8 +1,6 @@
 # BRUHN MEDIA | Deutsche Versionshinweise
 
-Die Discord-Benachrichtigungen werden aus diesen deutschen Versionshinweisen erstellt.
 Für jede öffentliche neue Tools-Manager-Version wird ein eigener Abschnitt ergänzt.
-Englische Git-Commit-Titel werden nicht automatisch in Discord übernommen.
 
 ## 1.4.1
 - **Dashboard korrigiert:** Leitstellen und Polizeischulen werden richtig benannt. Alle Gebäudetypen und acht weitere Fahrzeugtypen haben jetzt eine Bezeichnung.
