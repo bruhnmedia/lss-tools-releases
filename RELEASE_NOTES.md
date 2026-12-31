@@ -2,6 +2,13 @@
 
 Für jede öffentliche neue Tools-Manager-Version wird ein eigener Abschnitt ergänzt.
 
+## 1.6.0
+- **Wachen-Check – Ersatzfahrzeuge:** Du legst fest, welches Fahrzeug ein anderes ersetzen darf, zum Beispiel ein HLF 20 für ein LF 20. Jedes Fahrzeug zählt pro Wache nur einmal.
+- **Wachen-Check – mehrere Vorlagen:** Je Wachentyp sind mehrere Vorlagen möglich. Sie gelten für Wachen mit einer bestimmten Erweiterung, mit einem Text im Namen oder nach Auswahl von Hand.
+- **Einzelne Wachen:** In der Auswertung lässt sich jeder Wache eine andere Vorlage zuordnen oder die Prüfung abschalten.
+- **Bestehende Vorlagen bleiben erhalten** und heißen jetzt „Standardwache“.
+- **Behoben:** Ein Klick auf „Vorlage speichern“ direkt nach dem Ändern einer Anzahl konnte verloren gehen.
+
 ## 1.5.0
 - **Neu: Wachen-Check** als neuntes Modul im BRUHN MEDIA Appstore. Er zeigt, welcher Wache Fahrzeuge oder Erweiterungen fehlen und was insgesamt fehlt.
 - **Eigene Vorlagen:** Je Wachentyp eine Vorlage aus einer Musterwache übernehmen oder selbst zusammenstellen. Kleinwachen haben eigene Vorlagen.

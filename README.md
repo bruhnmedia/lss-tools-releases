@@ -4,7 +4,7 @@
 
 ## BRUHN MEDIA | Tools Manager
 
-**Aktuelle Version: 1.5.0**
+**Aktuelle Version: 1.6.0**
 
 **[Tools Manager für Tampermonkey installieren](https://raw.githubusercontent.com/bruhnmedia/lss-tools-releases/main/BRUHN_MEDIA_LSS_Tools_Manager.user.js)**
 
@@ -24,7 +24,7 @@ Sieh Dir die wichtigsten Funktionen des **BRUHN MEDIA | Tools Managers** direkt 
 | **Karten-Layouts – fünf Ansichten** | **Dashboard – Daten werden geladen** |
 | [![Karten-Layouts mit fünf auswählbaren Desktop-Ansichten](screenshots/karten-layouts.webp)](screenshots/karten-layouts.webp) | [![Dashboard beim Einlesen der Spielerdaten](screenshots/dashboard-laden.webp)](screenshots/dashboard-laden.webp) |
 
-> **Hinweis zu den Bildern:** Einige Screenshots stammen noch aus Version 1.3.1 und zeigen deshalb einen Appstore mit sieben Modulen. In der aktuellen Version **1.5.0** sind es neun.
+> **Hinweis zu den Bildern:** Einige Screenshots stammen noch aus Version 1.3.1 und zeigen deshalb einen Appstore mit sieben Modulen. In der aktuellen Version **1.6.0** sind es neun.
 
 Ein einziges Userscript mit eigenem **BRUHN MEDIA Appstore** und **neun unabhängig schaltbaren Modulen**:
 
@@ -36,7 +36,7 @@ Ein einziges Userscript mit eigenem **BRUHN MEDIA Appstore** und **neun unabhän
 - **Kartensteuerung:** Die Karte beim Spielstart dynamisch zentrieren oder bis zu 30 benannte Favoriten mit Position und Zoom speichern. Der Stern öffnet die Favoritenverwaltung; das Zielkreuz darüber stellt den gewählten Standard wieder her. Eine bisher gespeicherte Kartenposition wird übernommen.
 - **Karten-Layouts:** Fünf wählbare Desktop-Ansichten für Karte, Einsätze, Wachen, Chat und Funk: Standard, große Karte mit Seitenleiste, Karte oben, Vier-Spalten-Ansicht sowie kompakte Karte links. Die gewählte Ansicht wird gespeichert. In der Seitenleiste lassen sich Bereiche über eigenständige SVG-Icons wechseln; Listen nutzen die verfügbare Höhe und sind bei Bedarf separat scrollbar. Die Seitenleiste bleibt hinter geöffneten Einsatzfenstern.
 - **Leitstellenstatus (neu in 1.4.0):** Leitstellen direkt in der Wachenliste aktivieren oder deaktivieren. Grün zeigt eine aktive, Rot eine inaktive Leitstelle. Vor dem Deaktivieren wird eine Bestätigung verlangt; die Änderung betrifft immer nur die ausgewählte Leitstelle. Die Seite wird zur Kontrolle neu geladen. Das Modul ist standardmäßig deaktiviert.
-- **Wachen-Check (neu in 1.5.0):** Vergleicht Deine Wachen mit einer eigenen Vorlage je Wachentyp und zeigt, wo Fahrzeuge oder Erweiterungen fehlen. Vorlagen lassen sich aus einer Musterwache übernehmen. Erweiterungen im Bau zählen nicht als fehlend. Das Modul liest nur Spieldaten und kauft oder baut nichts. Es ist standardmäßig deaktiviert.
+- **Wachen-Check (erweitert in 1.6.0):** Vergleicht Deine Wachen mit eigenen Vorlagen und zeigt, wo Fahrzeuge oder Erweiterungen fehlen. Je Wachentyp sind mehrere Vorlagen möglich, zum Beispiel für Standard- und Großwachen. Du legst selbst fest, welche Fahrzeuge andere ersetzen dürfen. Vorlagen lassen sich aus einer Musterwache übernehmen. Erweiterungen im Bau zählen nicht als fehlend. Das Modul liest nur Spieldaten und kauft oder baut nichts. Es ist standardmäßig deaktiviert.
 
 ### Installation und Bedienung
 
@@ -47,7 +47,7 @@ Ein einziges Userscript mit eigenem **BRUHN MEDIA Appstore** und **neun unabhän
 5. Gewünschte Module über die Schalter aktivieren oder deaktivieren. Änderungen gelten nach dem Neuladen. Die zusätzlichen Module Dashboard, Verbandsverwaltung, Kartensteuerung, Karten-Layouts, Leitstellenstatus und **Wachen-Check** sind bei einer Neuinstallation standardmäßig deaktiviert und können gezielt eingeschaltet werden.
 6. Für **Karten-Layouts** das Modul aktivieren, neu laden und anschließend unter **BRUHN MEDIA → Karten-Layouts** eine Ansicht auswählen. Alternativ kann das aktive Modul direkt im Appstore über **Öffnen** gestartet werden. Die Layouts gelten auf der Hauptseite für Desktop-Bildschirme ab 961 px.
 7. Für **Leitstellenstatus** das Modul aktivieren und Leitstellenspiel neu laden. Unter **Wachen → Leitstelle** erscheinen anschließend die farbigen Schalter. Die eigenständige Leitstellenstatus-Beta in Tampermonkey **deaktivieren**, falls sie noch installiert ist.
-8. Für den **Wachen-Check** das Modul aktivieren, neu laden und **BRUHN MEDIA → Wachen-Check** öffnen. Unter **Vorlage bearbeiten** eine gut ausgestattete Wache übernehmen, bei Bedarf anpassen und speichern. Die Auswertung zeigt danach alle Wachen dieses Typs mit Lücken. Vorlagen werden nur im jeweiligen Browser gespeichert.
+8. Für den **Wachen-Check** das Modul aktivieren, neu laden und **BRUHN MEDIA → Wachen-Check** öffnen. Unter **Vorlagen bearbeiten** eine gut ausgestattete Wache übernehmen, bei Bedarf anpassen und speichern. Die Auswertung zeigt danach alle Wachen dieses Typs mit Lücken. Weitere Vorlagen gelten für Wachen mit einer bestimmten Erweiterung, einem Text im Namen oder nach Auswahl von Hand. Unter **Ersatzfahrzeuge** festlegen, was als gleichwertig zählt. Alle Angaben werden nur im jeweiligen Browser gespeichert.
 
 ### Fehlerbehebung
 
