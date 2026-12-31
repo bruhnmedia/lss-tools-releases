@@ -1,0 +1,45 @@
+name: BRUHN MEDIA | Release-Prüfung
+
+on:
+  pull_request:
+    paths:
+      - '*.user.js'
+      - '*.meta.js'
+      - 'README.md'
+      - 'RELEASE_NOTES.md'
+      - 'SHA256SUMS.txt'
+      - 'LIZENZ.md'
+      - '.github/scripts/check-release.mjs'
+      - '.github/workflows/release-check.yml'
+  push:
+    branches: [main]
+    paths:
+      - '*.user.js'
+      - '*.meta.js'
+      - 'README.md'
+      - 'RELEASE_NOTES.md'
+      - 'SHA256SUMS.txt'
+      - 'LIZENZ.md'
+      - '.github/scripts/check-release.mjs'
+      - '.github/workflows/release-check.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: Release-Dateien prüfen
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Metadaten, Version und Prüfsummen prüfen
+        run: node .github/scripts/check-release.mjs
+      - name: Syntax prüfen
+        run: node --check BRUHN_MEDIA_LSS_Tools_Manager.user.js
